@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Fri Mar 13 11:09:10 2026
+# Process ID: 11740
+# Current directory: E:/COLLEGE/B.Tech 8th SEM/Y-Dyuthi/AXI_protocol
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14676 E:\COLLEGE\B.Tech 8th SEM\Y-Dyuthi\AXI_protocol\AXI_protocol.xpr
+# Log file: E:/COLLEGE/B.Tech 8th SEM/Y-Dyuthi/AXI_protocol/vivado.log
+# Journal file: E:/COLLEGE/B.Tech 8th SEM/Y-Dyuthi/AXI_protocol\vivado.jou
+# Running On: DESKTOP-4QSGIV2, OS: Windows, CPU Frequency: 2112 MHz, CPU Physical cores: 12, Host memory: 16831 MB
+#-----------------------------------------------------------
+start_gui
+open_project {E:/COLLEGE/B.Tech 8th SEM/Y-Dyuthi/AXI_protocol/AXI_protocol.xpr}

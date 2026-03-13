@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_slave_behav/xsimk.exe -simmode gui -wdb tb_slave_behav.wdb -simrunnum 0 -socket 52551
+Design successfully loaded
+Design Loading Memory Usage: 9368 KB (Peak: 9368 KB)
+Design Loading CPU Usage: 61 ms
+Simulation completed
+Simulation Memory Usage: 10084 KB (Peak: 10084 KB)
+Simulation CPU Usage: 61 ms

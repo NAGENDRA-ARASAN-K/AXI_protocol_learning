@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../AXI_protocol.srcs/sources_1/new/fifo_mem.v" \
+"../../../../AXI_protocol.srcs/sources_1/new/ram_design.v" \
+"../../../../AXI_protocol.srcs/sources_1/new/slave.v" \
+"../../../../AXI_protocol.srcs/sim_1/new/tb_fifo.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
